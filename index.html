@@ -1,0 +1,363 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Passeport de Formation</title>
+
+<script>
+/*
+╔═══════════════════════════════════════════════════════════════════════════╗
+║                                                                           ║
+║              ZONE MODIFIABLE — ANNUAIRE DES VALIDATEURS                   ║
+║                                                                           ║
+║   Pour modifier un validateur :                                           ║
+║                                                                           ║
+║   1. Ouvrez ce fichier avec Bloc-notes                                   ║
+║      (clic droit sur le fichier > Ouvrir avec > Bloc-notes)              ║
+║                                                                           ║
+║   2. Trouvez l'outil que vous cherchez ci-dessous                        ║
+║      (ex: EPI, PRPO, CIL...)                                            ║
+║                                                                           ║
+║   3. Modifiez le texte entre les guillemets "..."                        ║
+║                                                                           ║
+║      Exemple pour changer un nom :                                        ║
+║        AVANT :  nom: "Carole Picard"                                     ║
+║        APRÈS :  nom: "Jean Dupont"                                       ║
+║                                                                           ║
+║      Exemple pour changer un téléphone :                                 ║
+║        AVANT :  tel: "Poste 167"                                         ║
+║        APRÈS :  tel: "Poste 200"                                         ║
+║                                                                           ║
+║   4. Enregistrez le fichier (Ctrl + S)                                   ║
+║   5. Re-déposez le fichier sur GitHub                                    ║
+║                                                                           ║
+║   ⚠ Modifiez UNIQUEMENT le texte entre guillemets "..."                  ║
+║   ⚠ Ne supprimez pas les virgules ni les accolades { }                   ║
+║   ⚠ Laissez "" (guillemets vides) si l'info n'est pas connue            ║
+║                                                                           ║
+╚═══════════════════════════════════════════════════════════════════════════╝
+*/
+
+
+/* ══════════════════════════════════════════════════════════════════════ */
+/*                           QUALITÉ                                     */
+/* ══════════════════════════════════════════════════════════════════════ */
+
+/* ─── PRPO ─────────────────────────────────────────────────────────── */
+var PRPO_nom = "";
+var PRPO_tel = "";
+var PRPO_score = "4";
+
+/* ─── MÉTROLOGIE ───────────────────────────────────────────────────── */
+var METROLOGIE_nom = "";
+var METROLOGIE_tel = "";
+var METROLOGIE_score = "3";
+
+/* ─── PRÉ-INVESTIGATION INCIDENT ──────────────────────────────────── */
+var PREINVESTIGATION_nom = "";
+var PREINVESTIGATION_tel = "";
+var PREINVESTIGATION_score = "3";
+
+/* ─── PARTICIPATION RCA (QUALITÉ) ─────────────────────────────────── */
+var QUALITE_RCA_nom = "";
+var QUALITE_RCA_tel = "";
+var QUALITE_RCA_score = "2";
+
+
+/* ══════════════════════════════════════════════════════════════════════ */
+/*                           SÉCURITÉ                                    */
+/* ══════════════════════════════════════════════════════════════════════ */
+
+/* ─── EPI ──────────────────────────────────────────────────────────── */
+var EPI_nom = "Carole Picard";
+var EPI_tel = "Poste 167";
+var EPI_score = "4";
+
+/* ─── BOS ──────────────────────────────────────────────────────────── */
+var BOS_nom = "Claire Catala";
+var BOS_tel = "Poste 116";
+var BOS_score = "4";
+
+/* ─── LOTO ─────────────────────────────────────────────────────────── */
+var LOTO_nom = "Claire Catala";
+var LOTO_tel = "Poste 116";
+var LOTO_score = "4";
+
+/* ─── TAG (SÉCURITÉ) ──────────────────────────────────────────────── */
+var SECURITE_TAG_nom = "TL / LL / Maintenance / HSE";
+var SECURITE_TAG_tel = "";
+var SECURITE_TAG_score = "3";
+
+/* ─── FPA / FICHE DE SOINS ────────────────────────────────────────── */
+var FPA_nom = "Claire Catala";
+var FPA_tel = "Poste 116";
+var FPA_score = "3";
+
+/* ─── PARTICIPATION RCA (SÉCURITÉ) ────────────────────────────────── */
+var SECURITE_RCA_nom = "Claire Catala";
+var SECURITE_RCA_tel = "Poste 116";
+var SECURITE_RCA_score = "2";
+
+/* ─── PARTICIPATION MOC ───────────────────────────────────────────── */
+var MOC_nom = "Animateur Réunion";
+var MOC_tel = "";
+var MOC_score = "2";
+
+
+/* ══════════════════════════════════════════════════════════════════════ */
+/*                           MACHINE                                     */
+/* ══════════════════════════════════════════════════════════════════════ */
+
+/* ─── CIL ──────────────────────────────────────────────────────────── */
+var CIL_nom = "Référent CIL";
+var CIL_tel = "";
+var CIL_score = "4";
+
+/* ─── DMS1 ─────────────────────────────────────────────────────────── */
+var DMS1_nom = "TL / Line Leader";
+var DMS1_tel = "";
+var DMS1_score = "3";
+
+/* ─── AUTO-MAINTENANCE ─────────────────────────────────────────────── */
+var AUTOMAINTENANCE_nom = "Maintenance";
+var AUTOMAINTENANCE_tel = "";
+var AUTOMAINTENANCE_score = "4";
+
+/* ─── CENTERLINE ───────────────────────────────────────────────────── */
+var CENTERLINE_nom = "Oussama Kabil";
+var CENTERLINE_tel = "";
+var CENTERLINE_score = "3";
+
+/* ─── MINI RCA ─────────────────────────────────────────────────────── */
+var MINIRCA_nom = "";
+var MINIRCA_tel = "";
+var MINIRCA_score = "3";
+
+/* ─── TAG (MACHINE) ───────────────────────────────────────────────── */
+var MACHINE_TAG_nom = "TL / LL / Maintenance / HSE";
+var MACHINE_TAG_tel = "";
+var MACHINE_TAG_score = "3";
+
+/* ─── PARTICIPATION BDA ───────────────────────────────────────────── */
+var BDA_nom = "Animateur Réunion";
+var BDA_tel = "";
+var BDA_score = "2";
+
+/* ─── KAIZEN ───────────────────────────────────────────────────────── */
+var KAIZEN_nom = "";
+var KAIZEN_tel = "";
+var KAIZEN_score = "";
+
+/* ─── ONE POINT LESSON ─────────────────────────────────────────────── */
+var OPL_nom = "";
+var OPL_tel = "";
+var OPL_score = "3";
+
+/* ─── WORK POINT ANALYSIS ─────────────────────────────────────────── */
+var WPA_nom = "";
+var WPA_tel = "";
+var WPA_score = "3";
+
+/* ─── RÉDACTION STANDARD ───────────────────────────────────────────── */
+var REDACTION_nom = "";
+var REDACTION_tel = "";
+var REDACTION_score = "3";
+
+
+/*
+╔═══════════════════════════════════════════════════════════════════════════╗
+║                                                                           ║
+║          ⛔ NE RIEN MODIFIER EN DESSOUS DE CETTE LIGNE ⛔                ║
+║                                                                           ║
+╚═══════════════════════════════════════════════════════════════════════════╝
+*/
+
+var SECTIONS = {
+  qualite: {
+    titre: "Qualité",
+    outils: [
+      { nom_outil: "PRPO", v_nom: function(){return PRPO_nom}, v_tel: function(){return PRPO_tel}, v_score: function(){return PRPO_score} },
+      { nom_outil: "Métrologie", v_nom: function(){return METROLOGIE_nom}, v_tel: function(){return METROLOGIE_tel}, v_score: function(){return METROLOGIE_score} },
+      { nom_outil: "Pré-investigation incident", v_nom: function(){return PREINVESTIGATION_nom}, v_tel: function(){return PREINVESTIGATION_tel}, v_score: function(){return PREINVESTIGATION_score} },
+      { nom_outil: "Participation RCA", v_nom: function(){return QUALITE_RCA_nom}, v_tel: function(){return QUALITE_RCA_tel}, v_score: function(){return QUALITE_RCA_score} }
+    ]
+  },
+  securite: {
+    titre: "Sécurité",
+    outils: [
+      { nom_outil: "EPI", v_nom: function(){return EPI_nom}, v_tel: function(){return EPI_tel}, v_score: function(){return EPI_score} },
+      { nom_outil: "BOS", v_nom: function(){return BOS_nom}, v_tel: function(){return BOS_tel}, v_score: function(){return BOS_score} },
+      { nom_outil: "Loto", v_nom: function(){return LOTO_nom}, v_tel: function(){return LOTO_tel}, v_score: function(){return LOTO_score} },
+      { nom_outil: "Tag", v_nom: function(){return SECURITE_TAG_nom}, v_tel: function(){return SECURITE_TAG_tel}, v_score: function(){return SECURITE_TAG_score} },
+      { nom_outil: "FPA / Fiche de Soins", v_nom: function(){return FPA_nom}, v_tel: function(){return FPA_tel}, v_score: function(){return FPA_score} },
+      { nom_outil: "Participation RCA", v_nom: function(){return SECURITE_RCA_nom}, v_tel: function(){return SECURITE_RCA_tel}, v_score: function(){return SECURITE_RCA_score} },
+      { nom_outil: "Participation MOC", v_nom: function(){return MOC_nom}, v_tel: function(){return MOC_tel}, v_score: function(){return MOC_score} }
+    ]
+  },
+  machine: {
+    titre: "Machine",
+    outils: [
+      { nom_outil: "CIL", v_nom: function(){return CIL_nom}, v_tel: function(){return CIL_tel}, v_score: function(){return CIL_score} },
+      { nom_outil: "DMS1", v_nom: function(){return DMS1_nom}, v_tel: function(){return DMS1_tel}, v_score: function(){return DMS1_score} },
+      { nom_outil: "Auto-Maintenance", v_nom: function(){return AUTOMAINTENANCE_nom}, v_tel: function(){return AUTOMAINTENANCE_tel}, v_score: function(){return AUTOMAINTENANCE_score} },
+      { nom_outil: "Centerline", v_nom: function(){return CENTERLINE_nom}, v_tel: function(){return CENTERLINE_tel}, v_score: function(){return CENTERLINE_score} },
+      { nom_outil: "Mini RCA", v_nom: function(){return MINIRCA_nom}, v_tel: function(){return MINIRCA_tel}, v_score: function(){return MINIRCA_score} },
+      { nom_outil: "Tag", v_nom: function(){return MACHINE_TAG_nom}, v_tel: function(){return MACHINE_TAG_tel}, v_score: function(){return MACHINE_TAG_score} },
+      { nom_outil: "Participation BDA", v_nom: function(){return BDA_nom}, v_tel: function(){return BDA_tel}, v_score: function(){return BDA_score} },
+      { nom_outil: "Kaizen", v_nom: function(){return KAIZEN_nom}, v_tel: function(){return KAIZEN_tel}, v_score: function(){return KAIZEN_score} },
+      { nom_outil: "One Point Lesson", v_nom: function(){return OPL_nom}, v_tel: function(){return OPL_tel}, v_score: function(){return OPL_score} },
+      { nom_outil: "Work Point Analysis", v_nom: function(){return WPA_nom}, v_tel: function(){return WPA_tel}, v_score: function(){return WPA_score} },
+      { nom_outil: "Rédaction Standard", v_nom: function(){return REDACTION_nom}, v_tel: function(){return REDACTION_tel}, v_score: function(){return REDACTION_score} }
+    ]
+  }
+};
+
+function go(viewId) {
+  var all = document.querySelectorAll('.view');
+  for (var i = 0; i < all.length; i++) all[i].style.display = 'none';
+  document.getElementById(viewId).style.display = 'flex';
+  window.scrollTo(0, 0);
+}
+
+function showSection(key) {
+  var sec = SECTIONS[key];
+  var c = document.getElementById('v-list');
+  var h = '<button class="back" onclick="go(\'v-home\')">&#8592; Retour</button><div class="page-inner">';
+  for (var i = 0; i < sec.outils.length; i++) {
+    var o = sec.outils[i];
+    var sc = o.v_score() ? '<span class="sc">Cible : ' + o.v_score() + '</span>' : '';
+    h += '<button class="tool" onclick="showContact(\'' + key + '\',' + i + ')"><h2>' + o.nom_outil + '</h2><div>' + sc + '<span class="arr">›</span></div></button>';
+  }
+  h += '</div>';
+  c.innerHTML = h;
+  go('v-list');
+}
+
+function showContact(key, idx) {
+  var o = SECTIONS[key].outils[idx];
+  var n = o.v_nom() || "Validateur à définir";
+  var t = o.v_tel() || "Téléphone à compléter";
+  var ini = o.v_nom() ? o.v_nom().split(' ').map(function(w){return w.charAt(0)}).join('').substring(0,2).toUpperCase() : "?";
+  var nCls = o.v_nom() ? "nm" : "nm tbd";
+  var tCls = o.v_tel() ? "ph" : "ph tbd";
+  var sHtml = o.v_score() ? '<div class="scr">Score cible : <b>' + o.v_score() + '</b></div>' : '';
+  var c = document.getElementById('v-contact');
+  c.innerHTML = '<button class="back" onclick="showSection(\'' + key + '\')">&#8592; Retour</button>'
+    + '<div class="contact-wrap"><div class="contact">'
+    + '<div class="av">' + ini + '</div>'
+    + '<div class="' + nCls + '">' + n + '</div>'
+    + '<div class="' + tCls + '">' + t + '</div>'
+    + sHtml
+    + '</div></div>';
+  go('v-contact');
+}
+</script>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{height:100%}
+body{
+  font-family:Calibri,Arial,sans-serif;
+  color:#3D3D3D;
+  min-height:100%;
+  background:linear-gradient(160deg,#4F2170 0%,#6B3A8A 30%,#f5f0fa 30.1%,#ede7f3 100%);
+  background-attachment:fixed;
+  -webkit-tap-highlight-color:transparent;
+}
+.hd{
+  background:linear-gradient(135deg,#4F2170,#6B3A8A);
+  color:#fff;padding:16px 16px 14px;text-align:center;
+  position:sticky;top:0;z-index:10;
+  box-shadow:0 2px 12px rgba(79,33,112,.35);
+}
+.hd h1{font-size:1.1em;margin-bottom:2px;letter-spacing:.5px}
+.hd p{font-size:.73em;opacity:.85}
+.ct{
+  max-width:420px;margin:0 auto;padding:12px 14px 30px;
+  min-height:calc(100vh - 56px);display:flex;flex-direction:column;
+}
+button{cursor:pointer;border:none;font-family:inherit;text-decoration:none;color:inherit;-webkit-tap-highlight-color:transparent;background:none}
+.view{display:none;flex-direction:column;min-height:calc(100vh - 100px)}
+#v-home{display:flex}
+#v-home .cards{
+  flex:1;display:flex;flex-direction:column;justify-content:center;gap:12px;padding:20px 0;
+}
+.card{
+  display:flex;align-items:center;justify-content:center;
+  background:#fff;border-radius:14px;padding:22px 16px;
+  box-shadow:0 4px 16px rgba(0,0,0,.12), 0 1px 4px rgba(0,0,0,.06);
+  border:1px solid rgba(255,255,255,.8);
+}
+.card:active{transform:scale(.98);box-shadow:0 2px 8px rgba(0,0,0,.1)}
+.card h2{font-size:1.1em;text-align:center;letter-spacing:.3px}
+.h-q{color:#b71c1c}
+.h-s{color:#2e7d32}
+.h-m{color:#1565c0}
+.page-inner{display:flex;flex-direction:column;gap:6px;padding:6px 0}
+.tool{
+  display:flex;align-items:center;justify-content:space-between;
+  background:rgba(255,255,255,.92);backdrop-filter:blur(6px);
+  border-radius:12px;padding:12px 14px;
+  box-shadow:0 1px 6px rgba(79,33,112,.08);
+  border:1px solid rgba(79,33,112,.05);text-align:left;
+}
+.tool:active{background:rgba(237,231,243,.9);transform:scale(.98)}
+.tool h2{font-size:.88em;color:#3D3D3D}
+.tool .sc{font-size:.63em;background:linear-gradient(135deg,#4F2170,#6B3A8A);color:#fff;padding:2px 8px;border-radius:10px;white-space:nowrap}
+.tool .arr{color:#bbb;font-size:1em;margin-left:8px}
+.back{
+  display:inline-flex;align-items:center;gap:6px;
+  background:rgba(255,255,255,.92);backdrop-filter:blur(6px);
+  color:#4F2170;font-size:.85em;font-weight:600;
+  padding:8px 16px;border-radius:10px;width:fit-content;
+  box-shadow:0 2px 8px rgba(79,33,112,.12);
+  border:1px solid rgba(79,33,112,.1);margin-bottom:10px;
+}
+.back:active{background:rgba(237,231,243,.9);transform:scale(.97)}
+.contact-wrap{
+  flex:1;display:flex;flex-direction:column;justify-content:center;padding:10px 0;
+}
+.contact{
+  background:rgba(255,255,255,.95);backdrop-filter:blur(6px);
+  border-radius:16px;padding:24px 18px;
+  box-shadow:0 4px 20px rgba(79,33,112,.1);
+  border:1px solid rgba(79,33,112,.06);text-align:center;
+}
+.av{
+  width:54px;height:54px;border-radius:50%;
+  background:linear-gradient(135deg,#4F2170,#6B3A8A);
+  color:#fff;display:flex;align-items:center;justify-content:center;
+  font-size:1.2em;font-weight:700;margin:0 auto 10px;
+  box-shadow:0 3px 10px rgba(79,33,112,.25);
+}
+.nm{font-size:1em;font-weight:700}
+.ph{
+  background:linear-gradient(135deg,#f9f7fc,#ede7f3);
+  border-radius:10px;padding:10px;margin-top:10px;
+  font-size:1em;font-weight:700;color:#4F2170;
+}
+.scr{margin-top:8px;font-size:.8em;color:#555}
+.scr b{color:#E18719}
+.tbd{color:#A52323;font-style:italic}
+</style>
+</head>
+<body>
+<div class="hd">
+<h1>Passeport de Formation</h1>
+<p>Annuaire de validation des compétences</p>
+</div>
+<div class="ct">
+<div id="v-home" class="view">
+<div class="cards">
+<button class="card" onclick="showSection('qualite')"><h2 class="h-q">Qualité</h2></button>
+<button class="card" onclick="showSection('securite')"><h2 class="h-s">Sécurité</h2></button>
+<button class="card" onclick="showSection('machine')"><h2 class="h-m">Machine</h2></button>
+</div>
+</div>
+<div id="v-list" class="view"></div>
+<div id="v-contact" class="view"></div>
+</div>
+</body>
+</html>
